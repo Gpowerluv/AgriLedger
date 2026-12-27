@@ -2,19 +2,19 @@
 
 <p align="center"><b>B2B farm-to-buyer trace, cold-chain risk and escrow-ready orders for Edo &amp; Ondo, Nigeria.</b></p>
 
-<h3 align="center">▶&nbsp; <a href="https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/">Open the live platform</a> &nbsp;◀</h3>
+<h3 align="center">▶&nbsp; <a href="https://gpowerluv.github.io/AgriLedger/">Open the live platform</a> &nbsp;◀</h3>
 
 <p align="center">
-  <a href="https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-open%20the%20platform-1F7A46?style=for-the-badge"></a>
-  <a href="https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/console.html"><img alt="Operator console" src="https://img.shields.io/badge/operator%20console-live-0C2A1E?style=for-the-badge"></a>
+  <a href="https://gpowerluv.github.io/AgriLedger/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-open%20the%20platform-1F7A46?style=for-the-badge"></a>
+  <a href="https://gpowerluv.github.io/AgriLedger/console.html"><img alt="Operator console" src="https://img.shields.io/badge/operator%20console-live-0C2A1E?style=for-the-badge"></a>
 </p>
 
 ## Where to go
 
 | What | Link |
 | --- | --- |
-| **Investor overview + interactive demo** | **https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/** |
-| Operator console (talks to a live API) | https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/console.html |
+| **Investor overview + interactive demo** | **https://gpowerluv.github.io/AgriLedger/** |
+| Operator console (talks to a live API) | https://gpowerluv.github.io/AgriLedger/console.html |
 | **Pilot pack** (summary, LOI, onboarding, API) | https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/pilot-pack.html |
 | Investor page source | [`web/index.html`](web/index.html) |
 | API reference (when running locally) | `http://127.0.0.1:8000/docs` |
@@ -22,8 +22,8 @@
 The investor page is a single self-contained HTML file — no server, no dependencies,
 no network calls. It runs the real 5% fee, escrow and spoilage-risk logic in the browser.
 
-> **Make it a one-click link on the repo page:** [Settings](https://github.com/Gpowerluv/AgriLedger-Feed-a-Home-Commerce-Layer-/settings)
-> → **Website** → paste `https://gpowerluv.github.io/AgriLedger-Feed-a-Home-Commerce-Layer-/` → Save.
+> **Make it a one-click link on the repo page:** [Settings](https://github.com/Gpowerluv/AgriLedger/settings)
+> → **Website** → paste `https://gpowerluv.github.io/AgriLedger/` → Save.
 > GitHub then shows it as a clickable "Website" link in the repo sidebar.
 
 ### Run it locally
